@@ -1,0 +1,8 @@
+# Local Modal / training artefacts (large; never commit)
+checkpoints/**
+!checkpoints/README.md
+
+__pycache__/
+.pytest_cache/
+.venv/
+venv/

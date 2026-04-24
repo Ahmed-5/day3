@@ -1,0 +1,26 @@
+# Core (small, CPU, offline-capable)
+numpy>=1.24,<2.3
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+Pillow>=10.0
+cryptography>=41.0
+gradio>=4.44,<5
+soundfile>=0.12
+librosa>=0.10
+matplotlib>=3.7
+
+# ASR (optional, Whisper-tiny or MMS — user installs as needed)
+# faster-whisper>=1.0      # CPU-friendly int8 Whisper
+# transformers>=4.44
+# torch>=2.1; platform_system != "Darwin" or platform_machine != "x86_64"
+
+# LLM fine-tune stack (optional, used only by scripts/train_qlora.py)
+# peft>=0.11
+# bitsandbytes>=0.43; platform_system == "Linux"
+# accelerate>=0.33
+# datasets>=2.19
+# trl>=0.9
+
+# GGUF inference (optional, runs the merged quantised adapter locally)
+# llama-cpp-python>=0.2.90

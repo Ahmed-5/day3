@@ -1,0 +1,33 @@
+{
+  "learner_id": "L001",
+  "week_starting": "2026-W17",
+  "sessions": 4,
+  "skills": {
+    "counting": {
+      "current": 0.82,
+      "delta": 0.12
+    },
+    "number_sense": {
+      "current": 0.54,
+      "delta": -0.01
+    },
+    "addition": {
+      "current": 0.68,
+      "delta": 0.16
+    },
+    "subtraction": {
+      "current": 0.42,
+      "delta": 0.02
+    },
+    "word_problem": {
+      "current": 0.38,
+      "delta": 0.08
+    }
+  },
+  "icons_for_parent": [
+    "overall_arrow=up",
+    "best_skill=counting",
+    "needs_help=word_problem"
+  ],
+  "voiced_summary_audio": ""
+}

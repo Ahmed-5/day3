@@ -1,0 +1,684 @@
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '5' in fr.", "output": "Bien essayé. La bonne réponse est 6."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '5' in kin.", "output": "Hafi — ni 4."}
+{"instruction": "A child learning math was asked: '34 plus 6 égale?'.", "input": "Child answered: '42' in fr.", "output": "Presque — c'est 40."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '15' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 13."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '6' in fr.", "output": "Très bien — c'est 6!"}
+{"instruction": "A child learning math was asked: '3 plus 2 equals?'.", "input": "Child answered: '4' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '7' in en.", "output": "Well done — it's 7!"}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '11' in kin.", "output": "Hafi — ni 8."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 7."}
+{"instruction": "A child learning math was asked: 'Imyembe zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '14' in en.", "output": "Well done — it's 14!"}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '2' in fr.", "output": "Bravo! La réponse est 2."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 12 or 19?'.", "input": "Child answered: '19' in en.", "output": "Well done — it's 19!"}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '2' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: '2 plus 3 égale?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '2' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '9' in kin.", "output": "Hafi — ni 10."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '47' in fr.", "output": "Presque — c'est 46."}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '32' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 34."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '3' in fr.", "output": "Bravo! La réponse est 3."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 13 ou 3?'.", "input": "Child answered: '14' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Byiza cyane! Igisubizo ni 3."}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '2' in kin.", "output": "Warakoze — ni 2!"}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '3' in kin.", "output": "Warakoze — ni 3!"}
+{"instruction": "A child learning math was asked: '8 plus 7 equals?'.", "input": "Child answered: '14' in en.", "output": "Almost — let's count: it's 15."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '4' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: '3 plus 4 égale?'.", "input": "Child answered: '6' in fr.", "output": "Bien essayé. La bonne réponse est 7."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '8' in fr.", "output": "Presque — c'est 10."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 3 or 13?'.", "input": "Child answered: '14' in en.", "output": "Almost — let's count: it's 13."}
+{"instruction": "A child learning math was asked: 'Combien de pommes?'.", "input": "Child answered: '3' in fr.", "output": "Très bien — c'est 3!"}
+{"instruction": "A child learning math was asked: 'Combien de livres?'.", "input": "Child answered: '5' in fr.", "output": "Bien essayé. La bonne réponse est 4."}
+{"instruction": "A child learning math was asked: '2 plus 10 égale?'.", "input": "Child answered: '12' in fr.", "output": "Bravo! La réponse est 12."}
+{"instruction": "A child learning math was asked: '17 plus 6 equals?'.", "input": "Child answered: '25' in en.", "output": "Almost — let's count: it's 23."}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '9' in en.", "output": "Well done — it's 9!"}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '3' in fr.", "output": "Bravo! La réponse est 3."}
+{"instruction": "A child learning math was asked: '3 plus 9 égale?'.", "input": "Child answered: '13' in fr.", "output": "Presque — c'est 12."}
+{"instruction": "A child learning math was asked: '8 plus 7 equals?'.", "input": "Child answered: '15' in en.", "output": "Well done — it's 15!"}
+{"instruction": "A child learning math was asked: '3 plus 2 equals?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 7."}
+{"instruction": "A child learning math was asked: '3 + 9 ni angahe?'.", "input": "Child answered: '13' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 12."}
+{"instruction": "A child learning math was asked: '34 plus 6 égale?'.", "input": "Child answered: '40' in fr.", "output": "Bravo! La réponse est 40."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '2' in kin.", "output": "Warakoze — ni 2!"}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '1' in fr.", "output": "Très bien — c'est 1!"}
+{"instruction": "A child learning math was asked: 'Ibitabo zingahe?'.", "input": "Child answered: '4' in kin.", "output": "Byiza cyane! Igisubizo ni 4."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Byiza cyane! Igisubizo ni 3."}
+{"instruction": "A child learning math was asked: '3 + 3 ni angahe?'.", "input": "Child answered: '7' in kin.", "output": "Hafi — ni 6."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '13' in en.", "output": "Almost — let's count: it's 14."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '8' in kin.", "output": "Hafi — ni 7."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 13 cyangwa 3?'.", "input": "Child answered: '12' in kin.", "output": "Hafi — ni 13."}
+{"instruction": "A child learning math was asked: '17 + 6 ni angahe?'.", "input": "Child answered: '22' in kin.", "output": "Hafi — ni 23."}
+{"instruction": "A child learning math was asked: '2 plus 10 égale?'.", "input": "Child answered: '11' in fr.", "output": "Presque — c'est 12."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '4' in kin.", "output": "Byiza cyane! Igisubizo ni 4."}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '8' in en.", "output": "Almost — let's count: it's 6."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '14' in kin.", "output": "Warakoze — ni 14!"}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '35' in en.", "output": "Almost — let's count: it's 34."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '40' in fr.", "output": "Presque — c'est 41."}
+{"instruction": "A child learning math was asked: 'Inyanya zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '5' in fr.", "output": "Très bien — c'est 5!"}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '12' in en.", "output": "Almost — let's count: it's 11."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '1' in kin.", "output": "Byiza cyane! Igisubizo ni 1."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '20' in fr.", "output": "Bien essayé. La bonne réponse est 21."}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '1' in en.", "output": "Well done — it's 1!"}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '10' in fr.", "output": "Presque — c'est 11."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 8."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '0' in en.", "output": "Almost — let's count: it's 2."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '3' in en.", "output": "Well done — it's 3!"}
+{"instruction": "A child learning math was asked: '3 plus 9 égale?'.", "input": "Child answered: '12' in fr.", "output": "Bravo! La réponse est 12."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '0' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '1' in en.", "output": "Great job! The answer is 1."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '41' in fr.", "output": "Bravo! La réponse est 41."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '11' in en.", "output": "Great job! The answer is 11."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '9' in fr.", "output": "Presque — c'est 10."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '5' in en.", "output": "Good try. The correct answer is 8."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '10' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 8."}
+{"instruction": "A child learning math was asked: '34 plus 6 equals?'.", "input": "Child answered: '40' in en.", "output": "Great job! The answer is 40."}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '34' in kin.", "output": "Warakoze — ni 34!"}
+{"instruction": "A child learning math was asked: 'How many books?'.", "input": "Child answered: '4' in en.", "output": "Well done — it's 4!"}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '31' in kin.", "output": "Hafi — ni 32."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '3' in fr.", "output": "Très bien — c'est 3!"}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '21' in fr.", "output": "Très bien — c'est 21!"}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '11' in fr.", "output": "Presque — c'est 10."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '8' in kin.", "output": "Byiza cyane! Igisubizo ni 8."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 15 ou 18?'.", "input": "Child answered: '19' in fr.", "output": "Bien essayé. La bonne réponse est 18."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '8' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '10' in fr.", "output": "Bien essayé. La bonne réponse est 8."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 13 ou 3?'.", "input": "Child answered: '13' in fr.", "output": "Très bien — c'est 13!"}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '5' in kin.", "output": "Warakoze — ni 5!"}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '14' in en.", "output": "Good try. The correct answer is 13."}
+{"instruction": "A child learning math was asked: '3 + 9 ni angahe?'.", "input": "Child answered: '12' in kin.", "output": "Warakoze — ni 12!"}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 8 ou 10?'.", "input": "Child answered: '11' in fr.", "output": "Bien essayé. La bonne réponse est 10."}
+{"instruction": "A child learning math was asked: '4 plus 3 equals?'.", "input": "Child answered: '8' in en.", "output": "Almost — let's count: it's 7."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '14' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 13."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '38' in kin.", "output": "Hafi — ni 41."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '0' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '46' in kin.", "output": "Byiza cyane! Igisubizo ni 46."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '9' in kin.", "output": "Byiza cyane! Igisubizo ni 9."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: '3 plus 4 equals?'.", "input": "Child answered: '6' in en.", "output": "Almost — let's count: it's 7."}
+{"instruction": "A child learning math was asked: 'Combien de mangues?'.", "input": "Child answered: '0' in fr.", "output": "Bien essayé. La bonne réponse est 2."}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '5' in en.", "output": "Good try. The correct answer is 6."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 13 cyangwa 3?'.", "input": "Child answered: '13' in kin.", "output": "Byiza cyane! Igisubizo ni 13."}
+{"instruction": "A child learning math was asked: '8 + 7 ni angahe?'.", "input": "Child answered: '15' in kin.", "output": "Warakoze — ni 15!"}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '5' in fr.", "output": "Très bien — c'est 5!"}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '49' in en.", "output": "Good try. The correct answer is 46."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '39' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 38."}
+{"instruction": "A child learning math was asked: '2 + 3 ni angahe?'.", "input": "Child answered: '5' in kin.", "output": "Warakoze — ni 5!"}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '15' in fr.", "output": "Presque — c'est 14."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '9' in en.", "output": "Great job! The answer is 9."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '8' in en.", "output": "Great job! The answer is 8."}
+{"instruction": "A child learning math was asked: '4 + 3 ni angahe?'.", "input": "Child answered: '7' in kin.", "output": "Warakoze — ni 7!"}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '10' in kin.", "output": "Warakoze — ni 10!"}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: 'Pome zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '10' in en.", "output": "Great job! The answer is 10."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '8' in kin.", "output": "Hafi — ni 7."}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '6' in en.", "output": "Great job! The answer is 6."}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 1."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '10' in fr.", "output": "Bien essayé. La bonne réponse est 8."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '4' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '1' in en.", "output": "Almost — let's count: it's 2."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '17' in fr.", "output": "Presque — c'est 18."}
+{"instruction": "A child learning math was asked: 'How many tomatoes?'.", "input": "Child answered: '6' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '3' in kin.", "output": "Byiza cyane! Igisubizo ni 3."}
+{"instruction": "A child learning math was asked: 'Combien de livres?'.", "input": "Child answered: '3' in fr.", "output": "Bien essayé. La bonne réponse est 4."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '1' in en.", "output": "Almost — let's count: it's 2."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '14' in en.", "output": "Good try. The correct answer is 13."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '10' in fr.", "output": "Très bien — c'est 10!"}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '4' in fr.", "output": "Très bien — c'est 4!"}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '3' in kin.", "output": "Hafi — ni 4."}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '3' in fr.", "output": "Presque — c'est 2."}
+{"instruction": "A child learning math was asked: '4 plus 6 equals?'.", "input": "Child answered: '11' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: '36 + 29 ni angahe?'.", "input": "Child answered: '65' in kin.", "output": "Byiza cyane! Igisubizo ni 65."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '5' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '18' in en.", "output": "Good try. The correct answer is 21."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '7' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 13 or 3?'.", "input": "Child answered: '10' in en.", "output": "Good try. The correct answer is 13."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '18' in en.", "output": "Great job! The answer is 18."}
+{"instruction": "A child learning math was asked: '17 plus 6 égale?'.", "input": "Child answered: '24' in fr.", "output": "Presque — c'est 23."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 2."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 13 cyangwa 3?'.", "input": "Child answered: '14' in kin.", "output": "Hafi — ni 13."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '13' in kin.", "output": "Byiza cyane! Igisubizo ni 13."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '8' in en.", "output": "Great job! The answer is 8."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '7' in kin.", "output": "Hafi — ni 9."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 12 or 19?'.", "input": "Child answered: '20' in en.", "output": "Good try. The correct answer is 19."}
+{"instruction": "A child learning math was asked: '2 + 3 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'Combien de pommes?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '9' in en.", "output": "Almost — let's count: it's 6."}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '33' in fr.", "output": "Presque — c'est 34."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 3."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 7 or 11?'.", "input": "Child answered: '11' in en.", "output": "Great job! The answer is 11."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '11' in en.", "output": "Good try. The correct answer is 8."}
+{"instruction": "A child learning math was asked: '4 + 6 ni angahe?'.", "input": "Child answered: '10' in kin.", "output": "Byiza cyane! Igisubizo ni 10."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '16' in en.", "output": "Good try. The correct answer is 14."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '48' in kin.", "output": "Hafi — ni 46."}
+{"instruction": "A child learning math was asked: '4 plus 6 égale?'.", "input": "Child answered: '10' in fr.", "output": "Très bien — c'est 10!"}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: '3 + 4 ni angahe?'.", "input": "Child answered: '7' in kin.", "output": "Warakoze — ni 7!"}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 3."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '4' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '7' in en.", "output": "Almost — let's count: it's 6."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '45' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 46."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '10' in fr.", "output": "Presque — c'est 13."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: '3 + 4 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 7."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '40' in fr.", "output": "Bien essayé. La bonne réponse est 41."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '4' in en.", "output": "Great job! The answer is 4."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '13' in kin.", "output": "Warakoze — ni 13!"}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '3' in kin.", "output": "Warakoze — ni 3!"}
+{"instruction": "A child learning math was asked: '2 plus 3 equals?'.", "input": "Child answered: '6' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: '17 plus 6 equals?'.", "input": "Child answered: '24' in en.", "output": "Almost — let's count: it's 23."}
+{"instruction": "A child learning math was asked: '2 plus 3 equals?'.", "input": "Child answered: '4' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: '3 plus 2 equals?'.", "input": "Child answered: '5' in en.", "output": "Well done — it's 5!"}
+{"instruction": "A child learning math was asked: '3 plus 4 égale?'.", "input": "Child answered: '7' in fr.", "output": "Très bien — c'est 7!"}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 12 cyangwa 19?'.", "input": "Child answered: '19' in kin.", "output": "Warakoze — ni 19!"}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '9' in fr.", "output": "Presque — c'est 8."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 7 or 11?'.", "input": "Child answered: '14' in en.", "output": "Almost — let's count: it's 11."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '7' in fr.", "output": "Bien essayé. La bonne réponse est 8."}
+{"instruction": "A child learning math was asked: '17 + 6 ni angahe?'.", "input": "Child answered: '23' in kin.", "output": "Byiza cyane! Igisubizo ni 23."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '8' in en.", "output": "Good try. The correct answer is 7."}
+{"instruction": "A child learning math was asked: '2 plus 3 equals?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '34' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 32."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '7' in en.", "output": "Almost — let's count: it's 8."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '13' in fr.", "output": "Très bien — c'est 13!"}
+{"instruction": "A child learning math was asked: '34 plus 6 égale?'.", "input": "Child answered: '41' in fr.", "output": "Bien essayé. La bonne réponse est 40."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '6' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '1' in fr.", "output": "Presque — c'est 2."}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '30' in en.", "output": "Almost — let's count: it's 32."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '8' in fr.", "output": "Bien essayé. La bonne réponse est 7."}
+{"instruction": "A child learning math was asked: '4 plus 6 égale?'.", "input": "Child answered: '11' in fr.", "output": "Presque — c'est 10."}
+{"instruction": "A child learning math was asked: 'Inyanya zingahe?'.", "input": "Child answered: '5' in kin.", "output": "Byiza cyane! Igisubizo ni 5."}
+{"instruction": "A child learning math was asked: '3 plus 3 égale?'.", "input": "Child answered: '5' in fr.", "output": "Presque — c'est 6."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 7."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '5' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 12 ou 19?'.", "input": "Child answered: '16' in fr.", "output": "Presque — c'est 19."}
+{"instruction": "A child learning math was asked: '1 + 4 ni angahe?'.", "input": "Child answered: '2' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '9' in fr.", "output": "Bravo! La réponse est 9."}
+{"instruction": "A child learning math was asked: '4 plus 6 equals?'.", "input": "Child answered: '10' in en.", "output": "Well done — it's 10!"}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 15 cyangwa 18?'.", "input": "Child answered: '17' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 18."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '38' in fr.", "output": "Bravo! La réponse est 38."}
+{"instruction": "A child learning math was asked: '36 plus 29 égale?'.", "input": "Child answered: '64' in fr.", "output": "Bien essayé. La bonne réponse est 65."}
+{"instruction": "A child learning math was asked: '5 + 9 ni angahe?'.", "input": "Child answered: '12' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 14."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Warakoze — ni 6!"}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '3' in en.", "output": "Great job! The answer is 3."}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '6' in fr.", "output": "Très bien — c'est 6!"}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '34' in en.", "output": "Well done — it's 34!"}
+{"instruction": "A child learning math was asked: '3 plus 4 égale?'.", "input": "Child answered: '10' in fr.", "output": "Bien essayé. La bonne réponse est 7."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '12' in en.", "output": "Good try. The correct answer is 13."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '5' in kin.", "output": "Byiza cyane! Igisubizo ni 5."}
+{"instruction": "A child learning math was asked: '1 plus 4 equals?'.", "input": "Child answered: '6' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '37' in en.", "output": "Almost — let's count: it's 38."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '13' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 14."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '41' in kin.", "output": "Byiza cyane! Igisubizo ni 41."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '3' in en.", "output": "Almost — let's count: it's 1."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 3 cyangwa 13?'.", "input": "Child answered: '14' in kin.", "output": "Hafi — ni 13."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '2' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 3 or 13?'.", "input": "Child answered: '16' in en.", "output": "Almost — let's count: it's 13."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '0' in fr.", "output": "Bien essayé. La bonne réponse est 1."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '9' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 8."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '15' in fr.", "output": "Presque — c'est 16."}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '8' in fr.", "output": "Bien essayé. La bonne réponse est 9."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 3 ou 13?'.", "input": "Child answered: '11' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 8 cyangwa 10?'.", "input": "Child answered: '9' in kin.", "output": "Hafi — ni 10."}
+{"instruction": "A child learning math was asked: '3 plus 2 égale?'.", "input": "Child answered: '6' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '36' in fr.", "output": "Bien essayé. La bonne réponse est 34."}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '2' in kin.", "output": "Byiza cyane! Igisubizo ni 2."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '10' in en.", "output": "Good try. The correct answer is 9."}
+{"instruction": "A child learning math was asked: '5 plus 9 equals?'.", "input": "Child answered: '13' in en.", "output": "Good try. The correct answer is 14."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '7' in kin.", "output": "Warakoze — ni 7!"}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '49' in fr.", "output": "Bien essayé. La bonne réponse est 48."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 7 cyangwa 11?'.", "input": "Child answered: '10' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 11."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '9' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 10."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '11' in kin.", "output": "Hafi — ni 10."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 8 or 10?'.", "input": "Child answered: '10' in en.", "output": "Well done — it's 10!"}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 2."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '21' in kin.", "output": "Byiza cyane! Igisubizo ni 21."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '3' in fr.", "output": "Presque — c'est 6."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '42' in en.", "output": "Good try. The correct answer is 41."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '10' in kin.", "output": "Hafi — ni 7."}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '6' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 1."}
+{"instruction": "A child learning math was asked: '8 + 7 ni angahe?'.", "input": "Child answered: '18' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 15."}
+{"instruction": "A child learning math was asked: 'Pome zingahe?'.", "input": "Child answered: '4' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '1' in fr.", "output": "Bien essayé. La bonne réponse est 4."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '4' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 13 ou 3?'.", "input": "Child answered: '14' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 15 ou 18?'.", "input": "Child answered: '18' in fr.", "output": "Très bien — c'est 18!"}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '8' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 9."}
+{"instruction": "A child learning math was asked: '1 plus 2 égale?'.", "input": "Child answered: '3' in fr.", "output": "Bravo! La réponse est 3."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '8' in en.", "output": "Good try. The correct answer is 9."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '3' in en.", "output": "Well done — it's 3!"}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '8' in en.", "output": "Good try. The correct answer is 9."}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '4' in kin.", "output": "Byiza cyane! Igisubizo ni 4."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '7' in fr.", "output": "Bien essayé. La bonne réponse est 8."}
+{"instruction": "A child learning math was asked: '5 plus 9 égale?'.", "input": "Child answered: '13' in fr.", "output": "Presque — c'est 14."}
+{"instruction": "A child learning math was asked: '17 plus 6 equals?'.", "input": "Child answered: '23' in en.", "output": "Well done — it's 23!"}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '5' in fr.", "output": "Bien essayé. La bonne réponse est 4."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '13' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '6' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '0' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '5' in kin.", "output": "Byiza cyane! Igisubizo ni 5."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '8' in en.", "output": "Good try. The correct answer is 7."}
+{"instruction": "A child learning math was asked: '3 plus 9 égale?'.", "input": "Child answered: '14' in fr.", "output": "Presque — c'est 12."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '20' in kin.", "output": "Hafi — ni 21."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 15 cyangwa 18?'.", "input": "Child answered: '18' in kin.", "output": "Byiza cyane! Igisubizo ni 18."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 4."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '2' in fr.", "output": "Presque — c'est 3."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 4 ou 7?'.", "input": "Child answered: '7' in fr.", "output": "Bravo! La réponse est 7."}
+{"instruction": "A child learning math was asked: '1 + 2 ni angahe?'.", "input": "Child answered: '2' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '33' in fr.", "output": "Bien essayé. La bonne réponse est 32."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '13' in fr.", "output": "Presque — c'est 16."}
+{"instruction": "A child learning math was asked: '36 plus 29 égale?'.", "input": "Child answered: '66' in fr.", "output": "Bien essayé. La bonne réponse est 65."}
+{"instruction": "A child learning math was asked: 'Combien de tomates?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '35' in en.", "output": "Almost — let's count: it's 34."}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '8' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 15 cyangwa 18?'.", "input": "Child answered: '19' in kin.", "output": "Hafi — ni 18."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '16' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 13."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '19' in en.", "output": "Almost — let's count: it's 18."}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '11' in kin.", "output": "Hafi — ni 10."}
+{"instruction": "A child learning math was asked: '1 plus 4 égale?'.", "input": "Child answered: '7' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 7 ou 11?'.", "input": "Child answered: '13' in fr.", "output": "Bien essayé. La bonne réponse est 11."}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '11' in kin.", "output": "Hafi — ni 10."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '17' in en.", "output": "Good try. The correct answer is 16."}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '8' in fr.", "output": "Bravo! La réponse est 8."}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '6' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '0' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '33' in fr.", "output": "Presque — c'est 32."}
+{"instruction": "A child learning math was asked: 'How many books?'.", "input": "Child answered: '5' in en.", "output": "Almost — let's count: it's 4."}
+{"instruction": "A child learning math was asked: 'How many books?'.", "input": "Child answered: '3' in en.", "output": "Almost — let's count: it's 4."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '7' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '10' in fr.", "output": "Presque — c'est 9."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: '3 plus 3 equals?'.", "input": "Child answered: '5' in en.", "output": "Almost — let's count: it's 6."}
+{"instruction": "A child learning math was asked: '1 + 2 ni angahe?'.", "input": "Child answered: '2' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '8' in fr.", "output": "Bien essayé. La bonne réponse est 11."}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '1' in kin.", "output": "Byiza cyane! Igisubizo ni 1."}
+{"instruction": "A child learning math was asked: '1 + 4 ni angahe?'.", "input": "Child answered: '5' in kin.", "output": "Byiza cyane! Igisubizo ni 5."}
+{"instruction": "A child learning math was asked: '5 plus 9 égale?'.", "input": "Child answered: '14' in fr.", "output": "Bravo! La réponse est 14."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'How many mangoes?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 2."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '11' in kin.", "output": "Warakoze — ni 11!"}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 4 or 7?'.", "input": "Child answered: '9' in en.", "output": "Almost — let's count: it's 7."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 1."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '2' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '13' in kin.", "output": "Byiza cyane! Igisubizo ni 13."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '13' in en.", "output": "Great job! The answer is 13."}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '19' in en.", "output": "Good try. The correct answer is 18."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 12 cyangwa 19?'.", "input": "Child answered: '20' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 19."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '1' in en.", "output": "Almost — let's count: it's 2."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 3 cyangwa 13?'.", "input": "Child answered: '10' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 13."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Byiza cyane! Igisubizo ni 3."}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '9' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 10."}
+{"instruction": "A child learning math was asked: '2 + 3 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 13 or 3?'.", "input": "Child answered: '13' in en.", "output": "Well done — it's 13!"}
+{"instruction": "A child learning math was asked: '2 plus 3 égale?'.", "input": "Child answered: '6' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '46' in fr.", "output": "Bravo! La réponse est 46."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '8' in kin.", "output": "Byiza cyane! Igisubizo ni 8."}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '7' in fr.", "output": "Presque — c'est 6."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: '3 plus 3 égale?'.", "input": "Child answered: '6' in fr.", "output": "Bravo! La réponse est 6."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '38' in kin.", "output": "Byiza cyane! Igisubizo ni 38."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Hafi — ni 6."}
+{"instruction": "A child learning math was asked: '3 plus 9 equals?'.", "input": "Child answered: '13' in en.", "output": "Good try. The correct answer is 12."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '8' in fr.", "output": "Presque — c'est 9."}
+{"instruction": "A child learning math was asked: '8 plus 7 égale?'.", "input": "Child answered: '15' in fr.", "output": "Très bien — c'est 15!"}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '3' in en.", "output": "Almost — let's count: it's 2."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '5' in fr.", "output": "Presque — c'est 4."}
+{"instruction": "A child learning math was asked: '3 plus 2 égale?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '7' in en.", "output": "Almost — let's count: it's 8."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '3' in fr.", "output": "Presque — c'est 2."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '15' in en.", "output": "Good try. The correct answer is 16."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '5' in kin.", "output": "Byiza cyane! Igisubizo ni 5."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 12 ou 19?'.", "input": "Child answered: '19' in fr.", "output": "Bravo! La réponse est 19."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '5' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '5' in fr.", "output": "Très bien — c'est 5!"}
+{"instruction": "A child learning math was asked: '3 + 2 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: '3 + 2 ni angahe?'.", "input": "Child answered: '5' in kin.", "output": "Warakoze — ni 5!"}
+{"instruction": "A child learning math was asked: 'How many tomatoes?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: '4 + 3 ni angahe?'.", "input": "Child answered: '8' in kin.", "output": "Hafi — ni 7."}
+{"instruction": "A child learning math was asked: '3 + 4 ni angahe?'.", "input": "Child answered: '10' in kin.", "output": "Hafi — ni 7."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 15 or 18?'.", "input": "Child answered: '21' in en.", "output": "Good try. The correct answer is 18."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '8' in kin.", "output": "Hafi — ni 9."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '7' in kin.", "output": "Hafi — ni 8."}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 1."}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '0' in en.", "output": "Good try. The correct answer is 2."}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '11' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: '4 plus 3 égale?'.", "input": "Child answered: '7' in fr.", "output": "Très bien — c'est 7!"}
+{"instruction": "A child learning math was asked: '3 plus 9 equals?'.", "input": "Child answered: '12' in en.", "output": "Well done — it's 12!"}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 15 ou 18?'.", "input": "Child answered: '19' in fr.", "output": "Bien essayé. La bonne réponse est 18."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '10' in fr.", "output": "Très bien — c'est 10!"}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '1' in fr.", "output": "Bravo! La réponse est 1."}
+{"instruction": "A child learning math was asked: 'How many apples?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 3 or 13?'.", "input": "Child answered: '13' in en.", "output": "Well done — it's 13!"}
+{"instruction": "A child learning math was asked: '4 + 6 ni angahe?'.", "input": "Child answered: '11' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 10."}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '1' in en.", "output": "Good try. The correct answer is 2."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '5' in en.", "output": "Well done — it's 5!"}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '9' in fr.", "output": "Bien essayé. La bonne réponse est 8."}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '47' in kin.", "output": "Hafi — ni 48."}
+{"instruction": "A child learning math was asked: '1 + 4 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '2' in fr.", "output": "Bravo! La réponse est 2."}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '5' in en.", "output": "Almost — let's count: it's 4."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '22' in fr.", "output": "Presque — c'est 21."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 13 or 3?'.", "input": "Child answered: '14' in en.", "output": "Good try. The correct answer is 13."}
+{"instruction": "A child learning math was asked: '3 plus 3 equals?'.", "input": "Child answered: '7' in en.", "output": "Almost — let's count: it's 6."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '15' in fr.", "output": "Bien essayé. La bonne réponse est 14."}
+{"instruction": "A child learning math was asked: '3 + 2 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '2' in en.", "output": "Almost — let's count: it's 1."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '2' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 15 or 18?'.", "input": "Child answered: '17' in en.", "output": "Almost — let's count: it's 18."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 1."}
+{"instruction": "A child learning math was asked: 'Combien de livres?'.", "input": "Child answered: '4' in fr.", "output": "Très bien — c'est 4!"}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '9' in kin.", "output": "Hafi — ni 8."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '5' in kin.", "output": "Byiza cyane! Igisubizo ni 5."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '14' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '10' in en.", "output": "Great job! The answer is 10."}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '3' in en.", "output": "Well done — it's 3!"}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '48' in kin.", "output": "Byiza cyane! Igisubizo ni 48."}
+{"instruction": "A child learning math was asked: '2 plus 10 equals?'.", "input": "Child answered: '12' in en.", "output": "Well done — it's 12!"}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '3' in en.", "output": "Well done — it's 3!"}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '3' in fr.", "output": "Presque — c'est 2."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Byiza cyane! Igisubizo ni 6."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 4 ou 7?'.", "input": "Child answered: '8' in fr.", "output": "Presque — c'est 7."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 8 ou 10?'.", "input": "Child answered: '11' in fr.", "output": "Bien essayé. La bonne réponse est 10."}
+{"instruction": "A child learning math was asked: '4 plus 3 equals?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 7."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '14' in en.", "output": "Good try. The correct answer is 13."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '5' in fr.", "output": "Très bien — c'est 5!"}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '1' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '12' in fr.", "output": "Presque — c'est 13."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '5' in kin.", "output": "Hafi — ni 6."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 8 cyangwa 10?'.", "input": "Child answered: '10' in kin.", "output": "Byiza cyane! Igisubizo ni 10."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '8' in fr.", "output": "Bravo! La réponse est 8."}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '4' in en.", "output": "Great job! The answer is 4."}
+{"instruction": "A child learning math was asked: '2 plus 3 égale?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '46' in kin.", "output": "Hafi — ni 48."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '7' in kin.", "output": "Byiza cyane! Igisubizo ni 7."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '8' in fr.", "output": "Bravo! La réponse est 8."}
+{"instruction": "A child learning math was asked: '1 plus 2 égale?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '9' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '11' in kin.", "output": "Hafi — ni 8."}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '4' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: 'How many apples?'.", "input": "Child answered: '3' in en.", "output": "Well done — it's 3!"}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 4 or 7?'.", "input": "Child answered: '7' in en.", "output": "Great job! The answer is 7."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '0' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: '2 + 10 ni angahe?'.", "input": "Child answered: '11' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 12."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '10' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '3' in fr.", "output": "Presque — c'est 2."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '8' in kin.", "output": "Byiza cyane! Igisubizo ni 8."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '8' in fr.", "output": "Presque — c'est 7."}
+{"instruction": "A child learning math was asked: 'Ibitabo zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 4."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '7' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '3' in fr.", "output": "Bravo! La réponse est 3."}
+{"instruction": "A child learning math was asked: 'Imyembe zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: '5 + 9 ni angahe?'.", "input": "Child answered: '13' in kin.", "output": "Hafi — ni 14."}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '5' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: '4 plus 3 égale?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 7."}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '0' in en.", "output": "Good try. The correct answer is 1."}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '5' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '9' in kin.", "output": "Hafi — ni 8."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: 'Inyanya zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '2' in en.", "output": "Well done — it's 2!"}
+{"instruction": "A child learning math was asked: '2 plus 3 égale?'.", "input": "Child answered: '2' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: '4 plus 6 égale?'.", "input": "Child answered: '8' in fr.", "output": "Presque — c'est 10."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: '5 plus 9 equals?'.", "input": "Child answered: '14' in en.", "output": "Great job! The answer is 14."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 12 ou 19?'.", "input": "Child answered: '20' in fr.", "output": "Presque — c'est 19."}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '3' in en.", "output": "Almost — let's count: it's 2."}
+{"instruction": "A child learning math was asked: '8 + 7 ni angahe?'.", "input": "Child answered: '16' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 15."}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '10' in fr.", "output": "Presque — c'est 9."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '46' in en.", "output": "Great job! The answer is 46."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 7 or 11?'.", "input": "Child answered: '12' in en.", "output": "Almost — let's count: it's 11."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '16' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: '3 plus 2 égale?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '9' in fr.", "output": "Presque — c'est 10."}
+{"instruction": "A child learning math was asked: 'Three children share 6 bananas equally. How many does each get?'.", "input": "Child answered: '2' in fr.", "output": "Bravo! La réponse est 2."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '9' in fr.", "output": "Presque — c'est 7."}
+{"instruction": "A child learning math was asked: 'Combien de mangues?'.", "input": "Child answered: '2' in fr.", "output": "Bravo! La réponse est 2."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '17' in kin.", "output": "Hafi — ni 16."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '39' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 38."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '3' in en.", "output": "Good try. The correct answer is 4."}
+{"instruction": "A child learning math was asked: '1 plus 2 equals?'.", "input": "Child answered: '2' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '13' in en.", "output": "Well done — it's 13!"}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '7' in fr.", "output": "Bravo! La réponse est 7."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '41' in en.", "output": "Well done — it's 41!"}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '4' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '6' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '3' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: '6 minus 3 equals?'.", "input": "Child answered: '2' in fr.", "output": "Presque — c'est 3."}
+{"instruction": "A child learning math was asked: '2 plus 3 égale?'.", "input": "Child answered: '7' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '42' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 41."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '3' in en.", "output": "Great job! The answer is 3."}
+{"instruction": "A child learning math was asked: '2 plus 10 égale?'.", "input": "Child answered: '11' in fr.", "output": "Presque — c'est 12."}
+{"instruction": "A child learning math was asked: '17 plus 6 égale?'.", "input": "Child answered: '23' in fr.", "output": "Bravo! La réponse est 23."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '5' in kin.", "output": "Warakoze — ni 5!"}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '17' in fr.", "output": "Presque — c'est 18."}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '7' in fr.", "output": "Bien essayé. La bonne réponse est 8."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '7' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 6."}
+{"instruction": "A child learning math was asked: '2 + 10 ni angahe?'.", "input": "Child answered: '12' in kin.", "output": "Byiza cyane! Igisubizo ni 12."}
+{"instruction": "A child learning math was asked: '8 plus 7 equals?'.", "input": "Child answered: '14' in en.", "output": "Good try. The correct answer is 15."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 15 or 18?'.", "input": "Child answered: '18' in en.", "output": "Well done — it's 18!"}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '8' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 8 or 10?'.", "input": "Child answered: '11' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: 'Combien de tomates?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '3' in fr.", "output": "Très bien — c'est 3!"}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '14' in en.", "output": "Almost — let's count: it's 13."}
+{"instruction": "A child learning math was asked: '36 plus 29 equals?'.", "input": "Child answered: '66' in en.", "output": "Almost — let's count: it's 65."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '11' in fr.", "output": "Bravo! La réponse est 11."}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '1' in kin.", "output": "Hafi — ni 2."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '6' in en.", "output": "Well done — it's 6!"}
+{"instruction": "A child learning math was asked: '2 plus 3 equals?'.", "input": "Child answered: '5' in en.", "output": "Well done — it's 5!"}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '6' in en.", "output": "Almost — let's count: it's 8."}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '4' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: '34 + 6 ni angahe?'.", "input": "Child answered: '40' in kin.", "output": "Warakoze — ni 40!"}
+{"instruction": "A child learning math was asked: '4 plus 3 égale?'.", "input": "Child answered: '6' in fr.", "output": "Presque — c'est 7."}
+{"instruction": "A child learning math was asked: '34 plus 6 equals?'.", "input": "Child answered: '42' in en.", "output": "Good try. The correct answer is 40."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '10' in fr.", "output": "Très bien — c'est 10!"}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '45' in fr.", "output": "Presque — c'est 48."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '15' in kin.", "output": "Hafi — ni 18."}
+{"instruction": "A child learning math was asked: '2 plus 10 equals?'.", "input": "Child answered: '13' in en.", "output": "Good try. The correct answer is 12."}
+{"instruction": "A child learning math was asked: '3 plus 3 égale?'.", "input": "Child answered: '3' in fr.", "output": "Presque — c'est 6."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '10' in en.", "output": "Almost — let's count: it's 11."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 4 cyangwa 7?'.", "input": "Child answered: '5' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 7."}
+{"instruction": "A child learning math was asked: '36 + 29 ni angahe?'.", "input": "Child answered: '66' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 65."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '7' in en.", "output": "Well done — it's 7!"}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '12' in en.", "output": "Almost — let's count: it's 10."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '16' in kin.", "output": "Warakoze — ni 16!"}
+{"instruction": "A child learning math was asked: '1 + 2 ni angahe?'.", "input": "Child answered: '3' in kin.", "output": "Byiza cyane! Igisubizo ni 3."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '3' in en.", "output": "Well done — it's 3!"}
+{"instruction": "A child learning math was asked: '4 plus 3 equals?'.", "input": "Child answered: '7' in en.", "output": "Great job! The answer is 7."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 1."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 8 ou 10?'.", "input": "Child answered: '10' in fr.", "output": "Bravo! La réponse est 10."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '14' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '16' in en.", "output": "Great job! The answer is 16."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '10' in kin.", "output": "Byiza cyane! Igisubizo ni 10."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 4 ou 7?'.", "input": "Child answered: '5' in fr.", "output": "Presque — c'est 7."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '8' in en.", "output": "Great job! The answer is 8."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: 'Combien de haricots?'.", "input": "Child answered: '7' in fr.", "output": "Bien essayé. La bonne réponse est 6."}
+{"instruction": "A child learning math was asked: 'A goat costs 150 RWF. Mama has 1050 RWF. How many goats can she buy?'.", "input": "Child answered: '7' in fr.", "output": "Très bien — c'est 7!"}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '5' in en.", "output": "Well done — it's 5!"}
+{"instruction": "A child learning math was asked: '3 plus 3 equals?'.", "input": "Child answered: '6' in en.", "output": "Well done — it's 6!"}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 8 or 10?'.", "input": "Child answered: '11' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: '36 plus 29 égale?'.", "input": "Child answered: '65' in fr.", "output": "Très bien — c'est 65!"}
+{"instruction": "A child learning math was asked: '1 plus 4 equals?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: '8 plus 7 égale?'.", "input": "Child answered: '12' in fr.", "output": "Presque — c'est 15."}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '33' in kin.", "output": "Hafi — ni 34."}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '48' in en.", "output": "Great job! The answer is 48."}
+{"instruction": "A child learning math was asked: 'How many apples?'.", "input": "Child answered: '2' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: '1 plus 2 equals?'.", "input": "Child answered: '3' in en.", "output": "Great job! The answer is 3."}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '0' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: '12 minus 5 equals?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 7."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '2' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '5' in kin.", "output": "Hafi — ni 4."}
+{"instruction": "A child learning math was asked: 'How many mangoes?'.", "input": "Child answered: '3' in en.", "output": "Almost — let's count: it's 2."}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '10' in en.", "output": "Well done — it's 10!"}
+{"instruction": "A child learning math was asked: '34 plus 6 equals?'.", "input": "Child answered: '41' in en.", "output": "Good try. The correct answer is 40."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '47' in en.", "output": "Almost — let's count: it's 46."}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '5' in kin.", "output": "Warakoze — ni 5!"}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '0' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 2."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '7' in en.", "output": "Good try. The correct answer is 8."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '12' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 13."}
+{"instruction": "A child learning math was asked: '2 + 3 ni angahe?'.", "input": "Child answered: '4' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '1' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '11' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '13' in fr.", "output": "Bravo! La réponse est 13."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '8' in fr.", "output": "Bravo! La réponse est 8."}
+{"instruction": "A child learning math was asked: '36 plus 29 equals?'.", "input": "Child answered: '65' in en.", "output": "Well done — it's 65!"}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '10' in fr.", "output": "Presque — c'est 8."}
+{"instruction": "A child learning math was asked: '36 + 29 ni angahe?'.", "input": "Child answered: '63' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 65."}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '4' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 3 ou 13?'.", "input": "Child answered: '14' in fr.", "output": "Bien essayé. La bonne réponse est 13."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 7 cyangwa 11?'.", "input": "Child answered: '12' in kin.", "output": "Hafi — ni 11."}
+{"instruction": "A child learning math was asked: 'Sara has 12 bananas. She gives away 2. How many remain?'.", "input": "Child answered: '11' in fr.", "output": "Bien essayé. La bonne réponse est 10."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 3 cyangwa 13?'.", "input": "Child answered: '13' in kin.", "output": "Byiza cyane! Igisubizo ni 13."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '4' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 12 or 19?'.", "input": "Child answered: '20' in en.", "output": "Good try. The correct answer is 19."}
+{"instruction": "A child learning math was asked: 'Ibishyimbo zingahe?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 5."}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '47' in en.", "output": "Good try. The correct answer is 48."}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '48' in fr.", "output": "Très bien — c'est 48!"}
+{"instruction": "A child learning math was asked: '1 plus 2 equals?'.", "input": "Child answered: '2' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: 'Combien de biscuits?'.", "input": "Child answered: '11' in fr.", "output": "Presque — c'est 10."}
+{"instruction": "A child learning math was asked: '2 plus 3 equals?'.", "input": "Child answered: '5' in en.", "output": "Great job! The answer is 5."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '20' in en.", "output": "Almost — let's count: it's 21."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '37' in fr.", "output": "Bien essayé. La bonne réponse est 38."}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '5' in en.", "output": "Almost — let's count: it's 4."}
+{"instruction": "A child learning math was asked: '8 minus 3 equals?'.", "input": "Child answered: '7' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: '9 minus 6 equals?'.", "input": "Child answered: '3' in kin.", "output": "Warakoze — ni 3!"}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '5' in en.", "output": "Almost — let's count: it's 3."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '16' in en.", "output": "Almost — let's count: it's 13."}
+{"instruction": "A child learning math was asked: 'Combien de mangues?'.", "input": "Child answered: '3' in fr.", "output": "Presque — c'est 2."}
+{"instruction": "A child learning math was asked: 'If a basket has 12 beans and you eat 7, how many remain?'.", "input": "Child answered: '4' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '15' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 16."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '10' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 11."}
+{"instruction": "A child learning math was asked: '2 + 10 ni angahe?'.", "input": "Child answered: '9' in kin.", "output": "Hafi — ni 12."}
+{"instruction": "A child learning math was asked: 'Amabiskwi zingahe?'.", "input": "Child answered: '4' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 3."}
+{"instruction": "A child learning math was asked: 'Jean has 7 cows. She gives away 5. How many remain?'.", "input": "Child answered: '2' in en.", "output": "Well done — it's 2!"}
+{"instruction": "A child learning math was asked: '3 plus 9 equals?'.", "input": "Child answered: '13' in en.", "output": "Good try. The correct answer is 12."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '13' in en.", "output": "Well done — it's 13!"}
+{"instruction": "A child learning math was asked: 'How many tomatoes?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: '2 + 3 ni angahe?'.", "input": "Child answered: '5' in kin.", "output": "Warakoze — ni 5!"}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '39' in fr.", "output": "Bien essayé. La bonne réponse est 38."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 4 cyangwa 7?'.", "input": "Child answered: '6' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 7."}
+{"instruction": "A child learning math was asked: 'What number comes right after 12?'.", "input": "Child answered: '12' in kin.", "output": "Hafi — ni 13."}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '11' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 9."}
+{"instruction": "A child learning math was asked: '17 plus 6 égale?'.", "input": "Child answered: '20' in fr.", "output": "Bien essayé. La bonne réponse est 23."}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '4' in fr.", "output": "Bien essayé. La bonne réponse est 5."}
+{"instruction": "A child learning math was asked: 'Combien de chèvres?'.", "input": "Child answered: '5' in fr.", "output": "Presque — c'est 3."}
+{"instruction": "A child learning math was asked: 'Amatoke zingahe?'.", "input": "Child answered: '2' in kin.", "output": "Byiza cyane! Igisubizo ni 2."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '0' in kin.", "output": "Hafi — ni 3."}
+{"instruction": "A child learning math was asked: 'Combien de pommes?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 3."}
+{"instruction": "A child learning math was asked: 'Mama has 11 drums and buys 5 more. How many now?'.", "input": "Child answered: '16' in fr.", "output": "Très bien — c'est 16!"}
+{"instruction": "A child learning math was asked: '1 plus 2 égale?'.", "input": "Child answered: '2' in fr.", "output": "Bien essayé. La bonne réponse est 3."}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '32' in fr.", "output": "Bravo! La réponse est 32."}
+{"instruction": "A child learning math was asked: 'What number comes between 47 and 49?'.", "input": "Child answered: '50' in en.", "output": "Almost — let's count: it's 48."}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '9' in kin.", "output": "Warakoze — ni 9!"}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '3' in fr.", "output": "Très bien — c'est 3!"}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '4' in fr.", "output": "Très bien — c'est 4!"}
+{"instruction": "A child learning math was asked: '17 + 6 ni angahe?'.", "input": "Child answered: '20' in kin.", "output": "Hafi — ni 23."}
+{"instruction": "A child learning math was asked: 'Mama has 5 tomatoes and buys 8 more. How many now?'.", "input": "Child answered: '12' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 13."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 4 cyangwa 7?'.", "input": "Child answered: '7' in kin.", "output": "Byiza cyane! Igisubizo ni 7."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '18' in kin.", "output": "Byiza cyane! Igisubizo ni 18."}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '10' in kin.", "output": "Warakoze — ni 10!"}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '31' in en.", "output": "Almost — let's count: it's 32."}
+{"instruction": "A child learning math was asked: 'Combien de tomates?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '32' in kin.", "output": "Byiza cyane! Igisubizo ni 32."}
+{"instruction": "A child learning math was asked: '1 plus 4 égale?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: '34 + 6 ni angahe?'.", "input": "Child answered: '37' in kin.", "output": "Hafi — ni 40."}
+{"instruction": "A child learning math was asked: 'A cookie costs 200 RWF. Mama has 1000 RWF. How many cookies can she buy?'.", "input": "Child answered: '2' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '9' in fr.", "output": "Bravo! La réponse est 9."}
+{"instruction": "A child learning math was asked: '2 plus 3 equals?'.", "input": "Child answered: '7' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: '5 plus 9 égale?'.", "input": "Child answered: '17' in fr.", "output": "Presque — c'est 14."}
+{"instruction": "A child learning math was asked: '3 + 3 ni angahe?'.", "input": "Child answered: '3' in kin.", "output": "Hafi — ni 6."}
+{"instruction": "A child learning math was asked: '2 plus 10 equals?'.", "input": "Child answered: '13' in en.", "output": "Good try. The correct answer is 12."}
+{"instruction": "A child learning math was asked: 'How many beans?'.", "input": "Child answered: '8' in en.", "output": "Well done — it's 8!"}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 7 ou 11?'.", "input": "Child answered: '10' in fr.", "output": "Bien essayé. La bonne réponse est 11."}
+{"instruction": "A child learning math was asked: 'How many goats?'.", "input": "Child answered: '2' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '2' in en.", "output": "Well done — it's 2!"}
+{"instruction": "A child learning math was asked: '2 plus 3 égale?'.", "input": "Child answered: '5' in fr.", "output": "Bravo! La réponse est 5."}
+{"instruction": "A child learning math was asked: 'What number comes right after 10?'.", "input": "Child answered: '14' in kin.", "output": "Hafi — ni 11."}
+{"instruction": "A child learning math was asked: '27 + 14 equals?'.", "input": "Child answered: '43' in en.", "output": "Good try. The correct answer is 41."}
+{"instruction": "A child learning math was asked: 'What number comes right after 3?'.", "input": "Child answered: '5' in en.", "output": "Good try. The correct answer is 4."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '18' in fr.", "output": "Bravo! La réponse est 18."}
+{"instruction": "A child learning math was asked: '1 plus 4 égale?'.", "input": "Child answered: '4' in fr.", "output": "Presque — c'est 5."}
+{"instruction": "A child learning math was asked: '5 + 9 ni angahe?'.", "input": "Child answered: '14' in kin.", "output": "Byiza cyane! Igisubizo ni 14."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 7 cyangwa 11?'.", "input": "Child answered: '11' in kin.", "output": "Byiza cyane! Igisubizo ni 11."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 12 cyangwa 19?'.", "input": "Child answered: '16' in kin.", "output": "Hafi — ni 19."}
+{"instruction": "A child learning math was asked: '2 + 3 ni angahe?'.", "input": "Child answered: '2' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: '8 plus 7 égale?'.", "input": "Child answered: '14' in fr.", "output": "Bien essayé. La bonne réponse est 15."}
+{"instruction": "A child learning math was asked: 'Three children share 9 cookies equally. How many does each get?'.", "input": "Child answered: '3' in fr.", "output": "Bravo! La réponse est 3."}
+{"instruction": "A child learning math was asked: '4 plus 6 equals?'.", "input": "Child answered: '11' in en.", "output": "Almost — let's count: it's 10."}
+{"instruction": "A child learning math was asked: 'Imyembe zingahe?'.", "input": "Child answered: '2' in kin.", "output": "Byiza cyane! Igisubizo ni 2."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '2' in fr.", "output": "Très bien — c'est 2!"}
+{"instruction": "A child learning math was asked: '62 - 28 equals?'.", "input": "Child answered: '34' in fr.", "output": "Bravo! La réponse est 34."}
+{"instruction": "A child learning math was asked: '7 minus 6 equals?'.", "input": "Child answered: '3' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 1."}
+{"instruction": "A child learning math was asked: '36 plus 29 equals?'.", "input": "Child answered: '66' in en.", "output": "Almost — let's count: it's 65."}
+{"instruction": "A child learning math was asked: 'Ibitabo zingahe?'.", "input": "Child answered: '1' in kin.", "output": "Hafi — ni 4."}
+{"instruction": "A child learning math was asked: '4 + 6 ni angahe?'.", "input": "Child answered: '8' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 10."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '39' in en.", "output": "Good try. The correct answer is 38."}
+{"instruction": "A child learning math was asked: 'A tomato costs 100 RWF. Mama has 850 RWF. How many tomatoes can she buy?'.", "input": "Child answered: '9' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 8."}
+{"instruction": "A child learning math was asked: '4 + 3 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Hafi — ni 7."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '2' in en.", "output": "Well done — it's 2!"}
+{"instruction": "A child learning math was asked: 'What number comes right after 9?'.", "input": "Child answered: '11' in en.", "output": "Good try. The correct answer is 10."}
+{"instruction": "A child learning math was asked: 'What number comes between 45 and 47?'.", "input": "Child answered: '47' in fr.", "output": "Presque — c'est 46."}
+{"instruction": "A child learning math was asked: '64 minus 26 equals?'.", "input": "Child answered: '38' in en.", "output": "Well done — it's 38!"}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 7 ou 11?'.", "input": "Child answered: '11' in fr.", "output": "Très bien — c'est 11!"}
+{"instruction": "A child learning math was asked: 'Which number is bigger: 4 or 7?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 7."}
+{"instruction": "A child learning math was asked: '3 minus 1 equals?'.", "input": "Child answered: '1' in fr.", "output": "Presque — c'est 2."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '14' in fr.", "output": "Très bien — c'est 14!"}
+{"instruction": "A child learning math was asked: '1 plus 4 equals?'.", "input": "Child answered: '7' in en.", "output": "Almost — let's count: it's 5."}
+{"instruction": "A child learning math was asked: 'Mama has 7 bananas and buys 7 more. How many now?'.", "input": "Child answered: '13' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 14."}
+{"instruction": "A child learning math was asked: 'How many bananas?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'How many mangoes?'.", "input": "Child answered: '2' in en.", "output": "Well done — it's 2!"}
+{"instruction": "A child learning math was asked: '16 minus 15 equals?'.", "input": "Child answered: '0' in en.", "output": "Almost — let's count: it's 1."}
+{"instruction": "A child learning math was asked: '3 plus 4 equals?'.", "input": "Child answered: '8' in en.", "output": "Good try. The correct answer is 7."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '4' in kin.", "output": "Hafi — ni 5."}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '7' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 6."}
+{"instruction": "A child learning math was asked: 'Mama has 9 books and buys 9 more. How many now?'.", "input": "Child answered: '17' in kin.", "output": "Hafi — ni 18."}
+{"instruction": "A child learning math was asked: 'Mama has 9 drums and buys 4 more. How many now?'.", "input": "Child answered: '13' in fr.", "output": "Très bien — c'est 13!"}
+{"instruction": "A child learning math was asked: '3 + 9 ni angahe?'.", "input": "Child answered: '13' in kin.", "output": "Hafi — ni 12."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '24' in kin.", "output": "Hafi — ni 21."}
+{"instruction": "A child learning math was asked: 'Sara has 4 mangoes and gets 5 more. How many now?'.", "input": "Child answered: '10' in en.", "output": "Good try. The correct answer is 9."}
+{"instruction": "A child learning math was asked: '34 + 6 ni angahe?'.", "input": "Child answered: '41' in kin.", "output": "Hafi — ni 40."}
+{"instruction": "A child learning math was asked: '3 plus 4 equals?'.", "input": "Child answered: '7' in en.", "output": "Well done — it's 7!"}
+{"instruction": "A child learning math was asked: '3 + 3 ni angahe?'.", "input": "Child answered: '6' in kin.", "output": "Byiza cyane! Igisubizo ni 6."}
+{"instruction": "A child learning math was asked: '77 minus 45 equals?'.", "input": "Child answered: '32' in en.", "output": "Well done — it's 32!"}
+{"instruction": "A child learning math was asked: 'Ihene zingahe?'.", "input": "Child answered: '8' in kin.", "output": "Warakoze — ni 8!"}
+{"instruction": "A child learning math was asked: '5 minus 2 equals?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: 'Pome zingahe?'.", "input": "Child answered: '3' in kin.", "output": "Byiza cyane! Igisubizo ni 3."}
+{"instruction": "A child learning math was asked: 'How many cookies?'.", "input": "Child answered: '4' in en.", "output": "Good try. The correct answer is 3."}
+{"instruction": "A child learning math was asked: '5 plus 9 equals?'.", "input": "Child answered: '15' in en.", "output": "Good try. The correct answer is 14."}
+{"instruction": "A child learning math was asked: 'Combien de bananes?'.", "input": "Child answered: '3' in fr.", "output": "Bien essayé. La bonne réponse est 2."}
+{"instruction": "A child learning math was asked: 'Ni iyihe nimero nini: 8 cyangwa 10?'.", "input": "Child answered: '11' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 10."}
+{"instruction": "A child learning math was asked: 'What number comes right after 7?'.", "input": "Child answered: '7' in en.", "output": "Almost — let's count: it's 8."}
+{"instruction": "A child learning math was asked: '38 minus 17 equals?'.", "input": "Child answered: '21' in en.", "output": "Well done — it's 21!"}
+{"instruction": "A child learning math was asked: '20 minus 16 equals?'.", "input": "Child answered: '2' in kin.", "output": "Wageragejeje neza. Igisubizo nyacyo ni 4."}
+{"instruction": "A child learning math was asked: '20 minus 15 equals?'.", "input": "Child answered: '6' in en.", "output": "Good try. The correct answer is 5."}
+{"instruction": "A child learning math was asked: 'Quel nombre est plus grand: 3 ou 13?'.", "input": "Child answered: '13' in fr.", "output": "Très bien — c'est 13!"}
